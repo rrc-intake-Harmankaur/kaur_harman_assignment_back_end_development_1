@@ -19,10 +19,7 @@ export const calculatePortfolioPerformance = (
 
     const profitOrLoss: number = currentValue - initialInvestment;
 
-    const percentageChange: number =
-        initialInvestment === 0
-            ? 0
-            : Math.round((profitOrLoss / initialInvestment) * 100 * 100) / 100;
+    const percentageChange: number = ((profitOrLoss / initialInvestment) * 100 );
 
     const performanceSummary: string =
         percentageChange === 0
