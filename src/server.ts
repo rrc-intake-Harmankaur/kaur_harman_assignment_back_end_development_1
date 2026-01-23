@@ -1,7 +1,10 @@
 import app from "./app";
+import { Server } from "http";
 
 const PORT = 3000;
 
-app.listen(PORT, () => {
-  console.log(`Server running on http://localhost:${PORT}`);
+const server: Server = app.listen(PORT, () => {
+    console.log(`Server is running on port ${PORT}`);
 });
+
+export { server };
