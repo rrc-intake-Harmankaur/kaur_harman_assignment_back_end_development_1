@@ -16,6 +16,7 @@ export const calculatePortfolioPerformance = (
     initialInvestment: number,
     currentValue: number
 ): PortfolioPerformanceResult => {
+    
     const profitOrLoss: number = currentValue - initialInvestment;
 
     const percentageChange: number =
